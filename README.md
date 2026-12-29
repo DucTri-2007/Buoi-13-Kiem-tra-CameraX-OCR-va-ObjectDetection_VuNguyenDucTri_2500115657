@@ -13,6 +13,6 @@
 
 ## Ảnh chụp minh chứng OCR
 
-| Trạng thái khởi động / quét | Trạng thái tạm dừng / tiếp tục |
+| Trạng thái khởi động / quét | Kết quả nhận diện OCR thực tế |
 |---|---|
-| ![OCR Scanning](KiemTra_DinhKy_2500115657/screenshots/ocr_scanning.png) | ![OCR Paused](KiemTra_DinhKy_2500115657/screenshots/ocr_paused.png) |
+| ![OCR Scanning](KiemTra_DinhKy_2500115657/screenshots/ocr_scanning.png) | ![OCR Live Result](KiemTra_DinhKy_2500115657/screenshots/ocr_live_result.jpg) |

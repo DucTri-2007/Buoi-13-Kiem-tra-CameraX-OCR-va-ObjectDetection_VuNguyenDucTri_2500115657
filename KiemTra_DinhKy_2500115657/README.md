@@ -25,6 +25,6 @@
 
 ## Ảnh chụp minh chứng
 
-| Trạng thái khởi động / quét | Trạng thái tạm dừng / tiếp tục |
+| Trạng thái khởi động / quét | Kết quả nhận diện OCR thực tế |
 |---|---|
-| ![OCR Scanning](screenshots/ocr_scanning.png) | ![OCR Paused](screenshots/ocr_paused.png) |
+| ![OCR Scanning](screenshots/ocr_scanning.png) | ![OCR Live Result](screenshots/ocr_live_result.jpg) |
