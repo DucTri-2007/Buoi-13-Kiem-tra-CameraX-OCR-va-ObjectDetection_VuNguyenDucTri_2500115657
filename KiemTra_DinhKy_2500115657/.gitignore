@@ -1,0 +1,16 @@
+# Android build outputs
+*.apk
+*.aar
+*.ap_
+build/
+app/build/
+.gradle/
+.kotlin/
+
+# Local machine configuration
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+.DS_Store
