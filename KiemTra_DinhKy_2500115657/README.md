@@ -1,5 +1,9 @@
 # VLSC Live Text Scanner (`KiemTra_DinhKy_2500115657`)
 
+- **Sinh viên:** Vũ Nguyễn Đức Trí
+- **MSSV:** 2500115657
+- **Package:** `vn.edu.vlsc.kiemtradinhky`
+
 Ứng dụng Android nhận diện văn bản thời gian thực từ camera bằng **CameraX** (`Preview` + `ImageAnalysis`) và **Google ML Kit Text Recognition**.
 
 ## Tính năng chính
