@@ -1,12 +1,15 @@
-# Buổi 13 — Kiểm tra định kỳ (CameraX + ML Kit OCR) & ML Kit Object Detection
+# Buổi 13 — Kiểm tra định kỳ (CameraX & ML Kit OCR)
 
 - **Sinh viên:** Vũ Nguyễn Đức Trí
 - **MSSV:** 2500115657
 
-Repository chứa 2 bài thực hành Buổi 13 môn Phát triển Ứng dụng Di động tích hợp AI (VLSC):
+## Project
+- [`KiemTra_DinhKy_2500115657`](KiemTra_DinhKy_2500115657/): Ứng dụng **VLSC Live Text Scanner** sử dụng CameraX (`Preview` + `ImageAnalysis`) và Google ML Kit Text Recognition (OCR) theo thời gian thực, hiển thị kết quả bằng `RecyclerView` (`ListAdapter` + `DiffUtil`), có nút **Tạm dừng / Tiếp tục** và **Sao chép** vào Clipboard.
 
-1. [`KiemTra_DinhKy_2500115657`](KiemTra_DinhKy_2500115657/): Bài kiểm tra định kỳ — Ứng dụng **VLSC Live Text Scanner** (CameraX `Preview` + `ImageAnalysis` + ML Kit Text Recognition + `RecyclerView` `ListAdapter`/`DiffUtil` + Tạm dừng/Tiếp tục + Sao chép Clipboard).
-2. [`lab_object_detection`](lab_object_detection/): Bài thực hành nhanh — Ứng dụng **Lab Object Detection** (`vn.edu.vlsc.lab_object_detection`, CameraX + ML Kit Object Detection & Tracking + `OverlayView`).
+## Hướng dẫn chạy
+1. Mở thư mục `KiemTra_DinhKy_2500115657` bằng Android Studio.
+2. Đảm bảo `local.properties` trỏ đúng tới `sdk.dir` trên máy của bạn.
+3. Chạy ứng dụng trên thiết bị thật hoặc AVD có camera, cấp quyền camera khi được hỏi.
 
 ## Ảnh chụp minh chứng OCR
 
